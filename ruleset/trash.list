@@ -1,6 +1,7 @@
 DOMAIN-SUFFIX,oklink.com
 DOMAIN-SUFFIX,oklink.com.w.cdngslb.com
 DOMAIN-SUFFIX,htx.com
+DOMAIN-SUFFIX,cubk.cn
 IP-CIDR,43.170.214.92/32,no-resolve
 IP-CIDR,43.170.93.92/32,no-resolve
 IP-CIDR,43.146.100.79/32,no-resolve
